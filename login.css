@@ -1,0 +1,148 @@
+.auth-section {
+  display: flex;
+  min-height: 520px;
+  max-width: 1280px;
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.auth-image {
+  flex: 1;
+  min-width: 0;
+  max-width: 50%;
+  overflow: hidden;
+}
+
+.auth-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.auth-form-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 5vw, 3.5rem);
+  background: var(--white);
+}
+
+.auth-form-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 400;
+  color: var(--dark);
+  text-align: center;
+  margin-bottom: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: 0.04em;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid rgba(0,0,0,0.18);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--dark);
+  background: var(--white);
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.auth-input::placeholder {
+  color: #bbb;
+}
+
+.auth-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(200, 169, 126, 0.15);
+}
+
+.toggle-pwd {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #bbb;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: color var(--transition);
+  padding: 4px;
+}
+
+.toggle-pwd:hover {
+  color: var(--mid);
+}
+
+
+.forgot-row {
+  text-align: right;
+  margin-bottom: 1.4rem;
+  margin-top: -0.3rem;
+}
+
+.forgot-link {
+  font-size: 0.82rem;
+  color: var(--accent);
+  transition: color var(--transition);
+}
+
+.forgot-link:hover {
+  color: var(--dark);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 0.5rem;
+  background: var(--white);
+  border: 1.5px solid rgba(0,0,0,0.2);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--dark);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.auth-btn:hover {
+  background: var(--dark);
+  color: var(--white);
+  border-color: var(--dark);
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 1.4rem;
+  font-size: 0.88rem;
+  color: var(--mid);
+}
+
+.auth-switch a {
+  color: #4a7fc1;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.auth-switch a:hover {
+  color: var(--dark);
+}
